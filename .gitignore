@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+outputs/
+lib/
+work/pyinstaller/
+work/*.spec
+work/qa_output/
+work/rendered/
+
+*.xlsx
+!tests/fixtures/*.xlsx
